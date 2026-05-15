@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reproductive Physiology Exam CBT by Eze Mary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <div class="login-container">
+    <h2>Welcome to Reproductive Physiology Exam CBT by Eze Mary</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Start Exam</button>
+  </div>
+
+  <script>
+    function login() {
+      const name = document.getElementById('username').value;
+      if (name.trim() !== "") {
+        localStorage.setItem("username", name);
+        window.location.href = "exam.html";
+      } else {
+        alert("Please enter your name to continue.");
+      }
+    }
+  </script>
+</body>
+</html>
